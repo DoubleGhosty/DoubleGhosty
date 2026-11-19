@@ -1,71 +1,101 @@
-# 🛡️ Ghosty (@DoubleGhosty)
+<!--
+  Bien vu, vous lisez le code source : c'est déjà un bon réflexe d'analyste.
+  FLAG : LEO{VIEW_SOURCE_OK}
+  Envoyez-le-moi sur LinkedIn, j'aurai compris que vous êtes passé·e par ici.
+-->
 
-> **Étudiant Ingénieur en Informatique @ [EPITA](https://www.epita.fr/)**  
-> Spécialisé en **Cybersécurité**, **Sécurité des Réseaux & Systèmes** et **Développement Logiciel Sécurisé**.
+# Léo Benghiat · `DoubleGhosty`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Léo_BENGHIAT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/l%C3%A9o-benghiat-47662b332/)
-[![Certifications](https://img.shields.io/badge/Certifications-Portfolio_Cyber-007ACC?style=for-the-badge&logo=cisco&logoColor=white)](https://github.com/DoubleGhosty/Certifications)
-[![Ethical Hacker](https://img.shields.io/badge/Pearson-Certified_Ethical_Hacker-red?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/DoubleGhosty/Certifications)
-[![CompTIA CASP+](https://img.shields.io/badge/CompTIA-CASP%2B_Advanced_Security-black?style=for-the-badge&logo=comptia&logoColor=white)](https://github.com/DoubleGhosty/Certifications)
-[![EPITA](https://img.shields.io/badge/École-EPITA_Paris-blueviolet?style=for-the-badge&logo=academia&logoColor=white)](https://www.epita.fr/)
+**Cybersécurité défensive & infrastructure IT** · 3<sup>e</sup> année Bachelor Cybersécurité à l'[EPITA Paris](https://www.epita.fr/)
 
----
+> 🔎 **Je recherche une alternance dès maintenant, ou un stage de 6 mois à partir de février 2027.**
+> Île-de-France · permis B · [me contacter sur LinkedIn](https://www.linkedin.com/in/l%C3%A9o-benghiat-47662b332/)
 
-### 🎯 Projets Phares & Recherche
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Léo_Benghiat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/l%C3%A9o-benghiat-47662b332/)
+[![EPITA](https://img.shields.io/badge/EPITA_Paris-Bachelor_Cybersécurité-5B2C83?style=for-the-badge)](https://www.epita.fr/)
+[![Midnight CTF](https://img.shields.io/badge/Midnight_CTF_2025-20e_sur_365_équipes-C2410C?style=for-the-badge)](#-compétition)
+[![Certifications](https://img.shields.io/badge/Certifications-portfolio-157F4A?style=for-the-badge)](https://github.com/DoubleGhosty/Certifications)
 
-<div align="center">
-
-| Projet | Domaine | Stack | Description |
-| :--- | :---: | :---: | :--- |
-| 🛡️ **[C2END](https://github.com/DoubleGhosty/C2END)** | **SOC & Détection** | `Python` `Docker` `FastAPI` | **Plateforme d'entraînement SOC / Blue Team** : simulateur de balisage C2 transparent conçu pour l'apprentissage et l'instrumentation de règles de détection réseau en laboratoire. |
-| ⚡ **[DataVortex-2](https://github.com/DoubleGhosty/DataVortex-2)** | **Threat Intel & Pipeline** | `C#` `.NET 8` `MTProto` | **Pipeline d'ingestion et d'archivage haute performance** : client Telegram MTProto concurrent, surveillance temps réel de canaux, traitement parallèle de flux et sécurisation des sessions par **DPAPI**. |
-| 🌐 **[KillAlive](https://github.com/DoubleGhosty/KillAlive)** | **Sécurité Réseau** | `JavaScript` `Chrome MV3` `TCP` | **Proxy rotatif & atténuation des fuites de sockets** : extension Chrome MV3 brisant la persistance des connexions Chrome (coalescing HTTP/2, pools keep-alive, QUIC) via relai local TCP. |
-| 🔐 **[SecretManager](https://github.com/DoubleGhosty/SecretManager)** | **Cryptographie** | `C#` `.NET 8` `WPF` | **Coffre-fort de secrets durci** : dérivation de clés robuste via **Argon2id**, étapes de blanchiment cryptographique en mémoire, HMAC en cascade avec peppers et chiffrement local. |
-| 🤖 **[AnyAndroid](https://github.com/DoubleGhosty/AnyAndroid)** | **Sécurité Système** | `C++` `Win32` `Dalvik` | **Exécution native et analyse d'applications** : compatibilité et exécution de bytecode DEX directement comme processus Windows natifs, incluant un module d'inspection statique durci d'APK. |
-| 🚀 **[ResellOs](https://github.com/DoubleGhosty/ResellOs)** | **Full-Stack SaaS** | `Next.js 16` `TypeScript` `Supabase` | **Plateforme d'automatisation avec architecture Zero-Trust** : Next.js App Router, authentification avec RLS (Row Level Security) Postgres, Stripe et intégration IA. |
-
-</div>
-
----
-
-### 🛡️ Domaines d'Expertise & Compétences
-
-```ascii
-Cybersécurité & Défense : Détection SOC, Modélisation de menaces, Analyse de trafic, C2 Simulation, Hardening
-Réseaux & Protocoles    : Protocoles TCP/IP, Sockets, HTTP/1.1 à HTTP/3, MTProto, Proxying (SOCKS/HTTP), Wireshark
-Cryptographie Appliquée : Dérivation de clés (Argon2id), Windows DPAPI, HMAC cascades, Chiffrement symétrique
-Langages & Systèmes     : C++, C# (.NET 8/9), Python, TypeScript, Shell / Bash, Windows Internals (Win32), Linux
-Web & Données Sécurisées: Next.js, React 19, Supabase RLS, MySQL, PostgreSQL, API REST, Docker, Git/CI-CD
+```text
+┌─ INC-2027-02 ────────────────────────────────── SÉVÉRITÉ : ÉLEVÉE ─┐
+│ Alerte   Un profil cybersécurité tente de rejoindre votre équipe.  │
+│ Suspect  Léo Benghiat, autodidacte depuis l'âge de 11 ans          │
+│ Preuves  1 jeu ressuscité · 20e/365 au Midnight CTF · 2 stages     │
+│ Indice   un flag est caché dans ce profil : regardez sous le capot │
+│ Action   recruter avant qu'il ne rejoigne une autre équipe         │
+└────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-### 💼 Expériences Pratiques
+### 🧪 Pièce à conviction n°1 : [Rayman Adventures Offline](https://github.com/DoubleGhosty/rayman-adventures-offline)
 
-- **Développeur Web & Sécurité des Données** *(Stage)* : Conception et sécurisation de flux, protection des données utilisateurs, gestion des accès & API, tests fonctionnels et documentation.
-- **Technicien Support Informatique & Sécurité Web** *(Stage)* : Audit et correction de vulnérabilités web, résolution d'incidents réseau, maintenance système (Windows/macOS) et sensibilisation à l'hygiène numérique.
+Le 26 juin 2023, l'éditeur de *Rayman Adventures* a éteint ses serveurs et le jeu mobile est devenu injouable. Je l'ai rendu de nouveau jouable, **sans internet ni compte** :
 
----
+- **Reverse engineering** de la bibliothèque native Android (`libuaf.so`, ARM64) pour rediriger tous les appels réseau du jeu.
+- **Serveur de jeu réécrit sans aucune documentation**, à partir du trafic observé, puis **embarqué dans l'application** (`127.0.0.1:18080`).
+- Résultat : aventures, œufs, boutique, classements et 14 événements saisonniers par an fonctionnent de nouveau, entièrement sur le téléphone.
 
-### 🎓 Certifications Validées
-
-*Retrouvez l'ensemble des attestations et badges sur [DoubleGhosty/Certifications](https://github.com/DoubleGhosty/Certifications)* :
-
-- 🛡️ **Cybersécurité** :
-  - **Pearson Certified Ethical Hacker**
-  - **CompTIA CASP+** *(CompTIA Advanced Security Practitioner)*
-  - **Cisco Networking Academy** : Ethical Hacker & Endpoint Security
-  - **Google Cybersecurity Certificate**
-  - **IBM / ISC2 Cybersecurity Certificate**
-- 🌐 **Systèmes, Réseaux & Code** :
-  - **Linux Essentials** & **Cisco Networking Basics**
-  - **Python Essentials (1 & 2)**, **C++ Essentials**, **Modern AI**
+`Android` `ARM64` `analyse réseau` `Python` `Java`
 
 ---
 
-### 📊 Activité & Métriques
+### 🎯 Autres projets
+
+| Projet | Domaine | Ce que ça fait | Stack |
+| :--- | :--- | :--- | :--- |
+| 🔐 **[SecretManager](https://github.com/DoubleGhosty/SecretManager)** | Cryptographie appliquée | Coffre-fort local durci pour secrets et identifiants : dérivation de clé Argon2id, protection DPAPI, chiffrement local | `C#` `.NET 8` `WPF` |
+| ⚡ **[DataVortex-2](https://github.com/DoubleGhosty/DataVortex-2)** | Automatisation | Pipeline d'ingestion et d'archivage haute performance, client Telegram MTProto, sessions protégées par DPAPI | `C#` `.NET 8` |
+| 🚀 **[ResellOs](https://github.com/DoubleGhosty/ResellOs)** | Web sécurisé | Plateforme SaaS d'automatisation : authentification et Row Level Security Postgres, paiements Stripe | `Next.js 16` `TypeScript` `Supabase` |
+| 🛡️ **C2END** | SOC & détection | Simulateur de trafic C2 pour entraîner les analystes à écrire et tester des règles de détection réseau *(dépôt privé, démo sur demande)* | `Python` `FastAPI` `Docker` |
+
+---
+
+### 🏁 Compétition
+
+**Midnight CTF 2025 : 20<sup>e</sup> sur 365 équipes** avec l'équipe EFREI BLACK, en compétition nationale (web, reverse, crypto).
+
+---
+
+### 💼 Expériences
+
+- **Alexis Gabriel**, Nogent-sur-Marne · *Stagiaire cybersécurité & développement* · juin – juillet 2026<br>
+  MVP complet d'une marketplace de seconde main (front, API REST Node.js/Express, MySQL), seul profil technique de l'équipe. Sécurité dès la conception : audit OWASP Top 10, scans OWASP ZAP, bcrypt, rate limiting, conformité RGPD, 38 tests.
+- **Ordiweb** · *Stagiaire cybersécurité & support IT* · avril – juin 2025<br>
+  Diagnostic matériel et logiciel sur postes Windows et Linux, déploiement de configurations, support utilisateurs, installation d'équipements sécurisés, suivi des tickets.
+
+---
+
+### 🧰 Compétences
+
+```text
+Défense          hardening Linux/Windows · détection d'anomalies · monitoring · EDR · audit & conformité
+Offensif         Kali Linux · Metasploit · Burp Suite · Nmap · OWASP ZAP · reverse engineering
+Infrastructure   diagnostic · installation de systèmes · réseaux TCP/IP · support · gestion de tickets
+Cryptographie    Argon2id · DPAPI · AES / RSA · 2FA
+Développement    Python · C# / .NET · C++ · TypeScript · PHP · SQL · API REST · Docker · Git
+Langues          français (natif) · anglais C1 (TOEIC blanc 785)
+```
+
+---
+
+### 🎓 Formation
+
+- **EPITA Paris** · Bachelor Cybersécurité, 3<sup>e</sup> année · 2026 – 2027
+- **EFREI Paris** · Bachelor Ingénierie & Cybersécurité, 1<sup>re</sup> et 2<sup>e</sup> années · 2024 – 2026
+- **Baccalauréat STI2D**, mention assez bien · 2024
+
+### 📜 Certifications et formations en ligne
+
+Toutes les attestations sont dans [DoubleGhosty/Certifications](https://github.com/DoubleGhosty/Certifications).
+
+- **Cisco Networking Academy** : Introduction to Cybersecurity, Ethical Hacker, Endpoint Security, Networking Basics, Linux Essentials, Python Essentials 1 & 2, C++ Essentials
+- **Google Cybersecurity Certificate** · **IBM / ISC2 Cybersecurity Certificate** (Coursera)
+- **Préparation au CEH** (Pearson, Coursera) · **Préparation au CompTIA CASP+ CAS-004** (Packt, Coursera)
+
+---
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=DoubleGhosty&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Statistiques GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DoubleGhosty&layout=compact&theme=tokyonight&hide_border=true" alt="Langages Principaux" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DoubleGhosty&layout=compact&theme=tokyonight&hide_border=true" alt="Langages principaux" />
 </p>
