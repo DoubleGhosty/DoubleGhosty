@@ -243,8 +243,12 @@ banner()
 hero()
 button("linkedin", "linkedin", 170)
 button("repos", "repositories", 206)
+button("certs", "certifications", 222)
 divider()
 CARDS = [
+    ("anyandroid", "AnyAndroid",
+     "Runs Android apps (DEX bytecode) as native Windows processes. No VM, no hypervisor, no guest Linux kernel.",
+     "c++ · dalvik · win32 · aosp libcore", 27),
     ("rayman", "rayman-adventures-offline",
      "A mobile game revived after its 2023 server shutdown: patched ARM64 native library and an embedded, rewritten game server.",
      "java · arm64 · reverse engineering", 21),
@@ -260,9 +264,6 @@ CARDS = [
     ("datavortex", "DataVortex-2",
      "High-throughput ingestion and archiving pipeline over Telegram MTProto, with DPAPI-protected sessions.",
      "c# · .net 8 · mtproto", 25),
-    ("certifications", "Certifications",
-     "Coursework and certificates: Cisco NetAcad, Google Cybersecurity, IBM / ISC2, CEH and CASP+ preparation.",
-     "cisco · google · isc2", 26),
 ]
 for c in CARDS:
     card(*c)

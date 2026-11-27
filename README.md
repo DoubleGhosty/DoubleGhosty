@@ -10,6 +10,8 @@
   <a href="https://www.linkedin.com/in/l%C3%A9o-benghiat-47662b332/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://github.com/DoubleGhosty?tab=repositories"><img src="assets/btn-repos.svg" height="40" alt="Repositories" /></a>
+  &nbsp;
+  <a href="https://github.com/DoubleGhosty/Certifications"><img src="assets/btn-certs.svg" height="40" alt="Certifications" /></a>
 </p>
 
 <br />
@@ -27,13 +29,12 @@
 <br />
 
 <p align="center">
+  <a href="https://github.com/DoubleGhosty/AnyAndroid"><img src="assets/card-anyandroid.svg" width="49%" alt="AnyAndroid" /></a>
   <a href="https://github.com/DoubleGhosty/rayman-adventures-offline"><img src="assets/card-rayman.svg" width="49%" alt="rayman-adventures-offline" /></a>
   <a href="https://github.com/DoubleGhosty/SecretManager"><img src="assets/card-secretmanager.svg" width="49%" alt="SecretManager" /></a>
   <a href="https://github.com/DoubleGhosty/KillAlive"><img src="assets/card-killalive.svg" width="49%" alt="KillAlive" /></a>
   <a href="https://github.com/DoubleGhosty/ResellOs"><img src="assets/card-resellos.svg" width="49%" alt="ResellOs" /></a>
-  <a href="https://github.com/DoubleGhosty/DataVortex-2"><img src="assets/card-datavortex.svg" width="49%" alt="DataVortex-2" /></a>
-  <a href="https://github.com/DoubleGhosty/Certifications"><img src="assets/card-certifications.svg" width="49%" alt="Certifications" /></a>
-</p>
+  <a href="https://github.com/DoubleGhosty/DataVortex-2"><img src="assets/card-datavortex.svg" width="49%" alt="DataVortex-2" /></a></p>
 
 <br />
 
